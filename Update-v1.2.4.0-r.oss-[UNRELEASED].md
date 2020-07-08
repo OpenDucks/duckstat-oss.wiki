@@ -22,7 +22,7 @@ Well, we've deployed a pretty huge update. We thought it would be quite stressy 
 
 But here are our three biggest implementions for this update.
 
-## [[Tokens|tokens]]
+## [[Tokens|#tokens]]
 
 Tokens for much stronger security.
 But how do they work?
@@ -43,7 +43,7 @@ If the token does not exist and the requests policies are set to advanced, the U
 
 Currently DuckStat-OSS will be using one token for all requests.
 
-## [[Settings|settings]]
+## [[Settings|#settings]]
 
 This major update also includes lots of customization!
 
