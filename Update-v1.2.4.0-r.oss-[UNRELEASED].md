@@ -1,3 +1,10 @@
+# MAJOR UPDATE 🥳 
+
+The update v1.2.4.0 will be the first Release of DuckStat-OSS for you to use completly risk-free!
+
+ETA: September 2020
+
+
 # Changelog
 
 **Added:**
@@ -85,6 +92,27 @@ You can enable or disable some areas or functions, so you can minimize the loadi
 
 You can choose between the following policies:
 
-- `requests_strict`
-- `requests_normal`
-- `requests_abort`
+- `requests_strict` - Requests can only proceed with a token that it got assigned.
+- `requests_normal` - Requests can proceed with any valid token.
+- `requests_abort` -  Requests are aborted.
+- `requests_allow_all` - This is for testing purposes only. Requests can proceed without any token.
+
+We suggest you using `requests_normal`, because it it is quite more lightweight and the requests proceed faster.
+
+### Tokens Policy
+
+Tokens also need a policy to run on.
+
+The tokens are used to authenticate a request with the server.
+Tokens are like the passports for your requests. Without them the requests cannot proceed (it also depends on which Request Policy you have activated.)
+
+You can choose between the following policies:
+
+- `tokens_strict` - The request can only proceed, when the token was never used before and it is valid.
+- `tokens_normal` - The token sticks to the Request Policy.
+- `tokens_blacklisted` - After use, the token get's blacklisted and cannot be used anymore.
+
+**Attention: The tokens policy may change during the development stage**
+
+
+# End
