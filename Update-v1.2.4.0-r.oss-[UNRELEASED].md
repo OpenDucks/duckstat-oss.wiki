@@ -115,4 +115,10 @@ You can choose between the following policies:
 **Attention: The tokens policy may change during the development stage**
 
 
+## Installation Guide
+
+The first time you are downloading DuckStat-OSS you are starting with a guide.
+
+It is asking you for the DataBase Connection, the Site Settings and several policies.
+
 # End
