@@ -74,7 +74,7 @@ In this Level, the following measures are enabled
 
 - passwords are encrypted
 - wrong login attempts disable login for 1 minute
-- no sensitive files can be viewed publically
+- no sensitive files can be viewed publicly
 
 **Advanced**
 
