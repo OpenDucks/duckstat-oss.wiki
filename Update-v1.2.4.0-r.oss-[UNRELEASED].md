@@ -100,6 +100,7 @@ You can choose between the following policies:
 We suggest you using `requests_normal`, because it it is quite more lightweight and the requests proceed faster.
 
 ### Tokens Policy
+**[DELAY: v1.2.5.0]**
 
 Tokens also need a policy to run on.
 
