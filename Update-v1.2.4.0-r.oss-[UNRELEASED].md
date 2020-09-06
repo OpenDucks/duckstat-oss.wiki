@@ -2,7 +2,7 @@
 
 The update v1.2.4.0 will be the first Release of DuckStat-OSS for you to use completly risk-free!
 
-ETA: September 2020
+ETA: Q4 2020
 
 
 # Changelog
